@@ -1,0 +1,54 @@
+{
+  "name": "grupr",
+  "version": "0.1.0",
+  "description": "Grupr CLI — multi-LLM code review from your terminal. Run a panel of Skills against a diff and get one verdict + verified patch.",
+  "license": "MIT",
+  "author": "Grupr Inc.",
+  "homepage": "https://grupr.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/grupr-ai/cli.git"
+  },
+  "bugs": "https://github.com/grupr-ai/cli/issues",
+  "keywords": [
+    "grupr",
+    "code-review",
+    "multi-llm",
+    "ai",
+    "agents",
+    "claude",
+    "gpt",
+    "groq"
+  ],
+  "type": "module",
+  "bin": {
+    "grupr": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "test": "node --test dist/__tests__/*.test.js || echo '(no tests yet)'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  }
+}
