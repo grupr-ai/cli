@@ -1,6 +1,9 @@
 {
-  "name": "grupr",
+  "name": "@grupr/cli",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Grupr CLI — multi-LLM code review from your terminal. Run a panel of Skills against a diff and get one verdict + verified patch.",
   "license": "MIT",
   "author": "Grupr Inc.",

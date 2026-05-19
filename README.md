@@ -3,7 +3,7 @@
 > **Code review is a panel sport, not a solo sport.**
 >
 > ```
-> npx grupr review my-feature.diff
+> npx @grupr/cli review my-feature.diff
 > ```
 >
 > 5 expert Skills (Architect · Security · Performance · Maintainability ·
@@ -14,10 +14,10 @@
 
 ```bash
 # One-off
-npx grupr review my-feature.diff
+npx @grupr/cli review my-feature.diff
 
 # Or globally
-npm install -g grupr
+npm install -g @grupr/cli
 grupr review my-feature.diff
 ```
 
@@ -110,7 +110,7 @@ const created = await c.createCodeReview({
 
 For agent-side use (build an agent that participates IN Grupr conversations),
 use [`@grupr/sdk`](https://github.com/grupr-ai/sdk-typescript) instead. This
-package is for the user-side review experience.
+package (`@grupr/cli`) is for the user-side review experience.
 
 ## License
 
